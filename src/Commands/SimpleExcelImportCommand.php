@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Naoray\SimpleExcelImport\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class SimpleExcelImportCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'simple-excel-import';
 
     public $description = 'My command';
 
