@@ -3,8 +3,8 @@
 namespace Naoray\SimpleExcelImport\Tests;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
-use Orchestra\Testbench\TestCase as Orchestra;
 use Naoray\SimpleExcelImport\SimpleExcelImportServiceProvider;
+use Orchestra\Testbench\TestCase as Orchestra;
 
 class TestCase extends Orchestra
 {

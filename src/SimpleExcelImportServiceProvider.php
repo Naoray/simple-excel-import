@@ -2,9 +2,9 @@
 
 namespace Naoray\SimpleExcelImport;
 
+use Naoray\SimpleExcelImport\Commands\SimpleExcelImportCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use Naoray\SimpleExcelImport\Commands\SimpleExcelImportCommand;
 
 class SimpleExcelImportServiceProvider extends PackageServiceProvider
 {
